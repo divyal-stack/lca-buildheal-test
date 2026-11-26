@@ -22,13 +22,16 @@
   <label for="qty-input">Quantity</label>
   <input id="qty-input" name="quantity" type="text" placeholder="Enter quantity" />
 
-  <!-- The locator to break for the heal test is the button id below. -->
-  <button id="place-order-btn" class="btn-primary" data-testid="place-order">Submit Order</button>
+  <!-- Locator intentionally broken for the heal test: id/class/testid changed + position shifted. Text kept stable. -->
+  <div class="actions-wrapper">
+    <span class="spacer" aria-hidden="true"></span>
+    <button id="cta-main" class="action-button">Submit Order</button>
+  </div>
 
   <p id="result">Order placed successfully</p>
 
   <script>
-    document.getElementById('place-order-btn').addEventListener('click', function () {
+    document.getElementById('cta-main').addEventListener('click', function () {
       document.getElementById('result').style.display = 'block';
     });
   </script>
