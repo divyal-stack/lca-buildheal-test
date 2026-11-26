@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Heal Test Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; }
+    h1 { font-size: 22px; }
+    .btn-primary {
+      background: #1565c0; color: #fff; border: none; padding: 12px 24px;
+      font-size: 16px; border-radius: 6px; cursor: pointer;
+    }
+    .btn-primary:hover { background: #0d47a1; }
+    #result { margin-top: 24px; font-size: 18px; color: #2e7d32; display: none; }
+    input { padding: 10px; font-size: 15px; width: 100%; box-sizing: border-box; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Build Heal Demo — StackDemo Order</h1>
+
+  <label for="qty-input">Quantity</label>
+  <input id="qty-input" name="quantity" type="text" placeholder="Enter quantity" />
+
+  <!-- The locator to break for the heal test is the button id below. -->
+  <button id="submit-btn" class="btn-primary" data-testid="place-order">Submit Order</button>
+
+  <p id="result">Order placed successfully</p>
+
+  <script>
+    document.getElementById('submit-btn').addEventListener('click', function () {
+      document.getElementById('result').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
